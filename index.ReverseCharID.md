@@ -59,7 +59,7 @@ console.log(
 
 #### Defined in
 
-[index.ts:169](https://github.com/arvinall/reverse-char-id/blob/bd47f02/src/index.ts#L169)
+[index.ts:169](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L169)
 
 ## Properties
 
@@ -79,7 +79,7 @@ Reference to [toValue](../wiki/index.ReverseCharID#tovalue)
 
 #### Defined in
 
-[index.ts:185](https://github.com/arvinall/reverse-char-id/blob/bd47f02/src/index.ts#L185)
+[index.ts:185](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L185)
 
 ___
 
@@ -99,7 +99,7 @@ Reference to [toValue](../wiki/index.ReverseCharID#tovalue)
 
 #### Defined in
 
-[index.ts:188](https://github.com/arvinall/reverse-char-id/blob/bd47f02/src/index.ts#L188)
+[index.ts:188](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L188)
 
 ## Methods
 
@@ -115,4 +115,4 @@ Next ID
 
 #### Defined in
 
-[index.ts:175](https://github.com/arvinall/reverse-char-id/blob/bd47f02/src/index.ts#L175)
+[index.ts:175](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L175)
