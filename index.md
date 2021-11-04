@@ -43,7 +43,7 @@ const Z_to_A: CharRange = ['Z', 'A']
 
 #### Defined in
 
-[index.ts:18](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L18)
+[index.ts:18](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/index.ts#L18)
 
 ___
 
@@ -64,7 +64,7 @@ const Z_to_A: CodeRange = [
 
 #### Defined in
 
-[index.ts:31](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L31)
+[index.ts:31](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/index.ts#L31)
 
 ___
 
@@ -82,7 +82,7 @@ const Z_to_A: Range = ['Z', 'A']
 
 #### Defined in
 
-[index.ts:41](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L41)
+[index.ts:41](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/index.ts#L41)
 
 ## Variables
 
@@ -102,7 +102,7 @@ const zero_to_z: Range[] = [
 
 #### Defined in
 
-[index.ts:64](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L64)
+[index.ts:64](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/index.ts#L64)
 
 ___
 
@@ -122,7 +122,7 @@ const z_to_zero: Range[] = [
 
 #### Defined in
 
-[index.ts:95](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L95)
+[index.ts:95](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/index.ts#L95)
 
 ## Functions
 
@@ -144,4 +144,4 @@ Convert [Range](../wiki/index#range) to [CodeRange](../wiki/index#coderange)
 
 #### Defined in
 
-[index.ts:109](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L109)
+[index.ts:109](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/index.ts#L109)

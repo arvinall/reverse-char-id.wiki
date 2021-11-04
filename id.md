@@ -40,7 +40,7 @@ console.log(codeRangeIsReverse(z_to_a)) // true
 
 #### Defined in
 
-[id.ts:45](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/id.ts#L45)
+[id.ts:45](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/id.ts#L45)
 
 ___
 
@@ -80,7 +80,7 @@ Next ID based on codeRanges and lastID
 
 #### Defined in
 
-[id.ts:138](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/id.ts#L138)
+[id.ts:138](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/id.ts#L138)
 
 ___
 
@@ -114,7 +114,7 @@ codeRange that contain target character
 
 #### Defined in
 
-[id.ts:63](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/id.ts#L63)
+[id.ts:63](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/id.ts#L63)
 
 ___
 
@@ -143,7 +143,7 @@ Character of first codePoint in first codeRange
 
 #### Defined in
 
-[id.ts:15](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/id.ts#L15)
+[id.ts:15](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/id.ts#L15)
 
 ___
 
@@ -172,7 +172,7 @@ Character of last codePoint in last codeRange
 
 #### Defined in
 
-[id.ts:29](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/id.ts#L29)
+[id.ts:29](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/id.ts#L29)
 
 ___
 
@@ -207,4 +207,4 @@ Next character based on codeRanges
 
 #### Defined in
 
-[id.ts:97](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/id.ts#L97)
+[id.ts:97](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/id.ts#L97)

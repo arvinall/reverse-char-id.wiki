@@ -1,4 +1,4 @@
-## Reverse Char Id - v0.0.1
+## Reverse Char Id - v1.0.0
 
 - [Home](../wiki/Home)
 - [Exports](../wiki/Exports)

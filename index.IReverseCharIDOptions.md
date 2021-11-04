@@ -19,7 +19,7 @@ Start point of reverseCharID  **Default**: `''`
 
 #### Defined in
 
-[index.ts:132](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L132)
+[index.ts:132](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/index.ts#L132)
 
 ___
 
@@ -31,4 +31,4 @@ List of ranges in any order **Default**: `[['0', '9']]`
 
 #### Defined in
 
-[index.ts:130](https://github.com/arvinall/reverse-char-id/blob/5eebe80/src/index.ts#L130)
+[index.ts:130](https://github.com/arvinall/reverse-char-id/blob/8d97997/src/index.ts#L130)
